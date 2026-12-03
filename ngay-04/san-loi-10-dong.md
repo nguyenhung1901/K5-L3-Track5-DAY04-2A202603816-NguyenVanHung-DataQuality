@@ -7,16 +7,16 @@
 
 | Dòng | Chuyến | Lỗi hay nghi vấn | Chiều | Bằng chứng | Phe thấy đau nhất |
 |---|---|---|---|---|---|
-| 1 | CX1001 | … | … | … | … |
-| 2 | CX1002 | … | … | … | … |
-| 3 | CX1003 | … | … | … | … |
-| 4 | CX1004 | … | … | … | … |
-| 5 | CX1005 | … | … | … | … |
-| 6 | CX1005 | … | … | … | … |
-| 7 | CX1007 | … | … | … | … |
-| 8 | CX1008 | … | … | … | … |
-| 9 | CX1009 | … | … | … | … |
-| 10 | CX1010 | … | … | … | … |
+| 1 | CX1001 | Sạch | … | Chưa phát hiện vi phạm trong các trường được kiểm tra | … |
+| 2 | CX1002 | Lỗi | Đầy đủ | gia_cuoc_vnd để trống dù trang_thai = hoan_thanh | Tài chính |
+| 3 | CX1003 | Lỗi | Hợp lệ | giá trị kenh viết sai | Data Science |
+| 4 | CX1004 | Lỗi | Chính xác | thời gian ket_thuc_luc sớm hơn dat_luc | Data Science |
+| 5 | CX1005 | Lỗi | Kịp thời | Ghi nhận kết thúc sau 73 giờ 14 phút, vượt ngưỡng tham chiếu 2 giờ | Tài chính |
+| 6 | CX1005 | Lỗi | Duy nhất | chuyến này đã được ghi rồi, trùng lặp | Data Science |
+| 7 | CX1007 | Nghi vấn | Chính xác | gia_cuoc_vnd khó có thể là 47 đồng, có thể là sai đơn vị tiền | Tài chính |
+| 8 | CX1008 | Nghi vấn | Hợp lệ | tai_xe_id không đúng mẫu TX+4 chữ số | Data Science |
+| 9 | CX1009 | Lỗi | Hợp lệ | ket_thuc_luc = 2026-12-22 09:05 nằm sau thời điểm trích dữ liệu, vi phạm quy tắc thời gian kết thúc. | Data Science |
+| 10 | CX1010 | Lỗi | Hợp lệ | gia_cuoc_vnd không thể là âm | Tài chính |
 
-**Cặp chấm chéo là:** …
-**Một dòng hai cặp ghi khác nhau, và nhóm chốt thế nào:** …
+**Cặp chấm chéo là:** Hoàng Ngọc Hiệu
+**Một dòng hai cặp ghi khác nhau, và nhóm chốt thế nào:** CX1008 khác nhau về lỗi hay nghi vấn, chốt nghi vấn vì chưa chắc ID tài xế này là sai
