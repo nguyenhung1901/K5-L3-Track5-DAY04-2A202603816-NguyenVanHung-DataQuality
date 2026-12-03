@@ -1,7 +1,5 @@
 # TEAM · Track 5 · Day 04
 
-- **Họ tên:** Nguyễn Văn Hùng
-- **MSSV:** 2A202603816
 - **Lớp:** K5 · L3 · Track 5
 - **Nhóm/Cá nhân red-team trong Lab 4 (nhóm bên cạnh):** Bùi Đình Quý Anh
 

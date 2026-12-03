@@ -95,6 +95,7 @@
 
 **Nguồn:** ChatGPT hỗ trợ viết bản nháp, người làm bài rà soát logic và thử với `labkit` · **Hành động khi trượt:** cảnh báo
 
+**Ghi chú kiểm thử tuần 48:** DQ-R06 trả về **0 dòng vi phạm**. Điều kiện SQL chỉ phát hiện các bản ghi có cùng `chuyen_id` nhưng `tai_xe_id` khác nhau (không rỗng). Dữ liệu tuần 48 không có trường hợp thỏa điều kiện này, nên giữ quy tắc để giám sát các kỳ tiếp theo. Các mã tài xế có hậu tố `-B` không tự chứng minh hai hồ sơ thuộc cùng một người; cần đối chiếu định danh và xác nhận nghiệp vụ trước khi kết luận trùng thực thể.
 
 ### DQ-R07 · Mã chuyến không trùng
 
